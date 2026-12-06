@@ -3,4 +3,5 @@ ocr
 ncnn.dll
 openh264.dll
 scrcpy-server
+cloudflared.exe
 Settings.ini
